@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./base-styles.css" />
+    <title>Aurora & Eli · Wedding RSVP</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#home">A+E · 13 March</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="#story">Story</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#venue">Venue</a></li>
+          <li><a href="#rsvp" class="btn btn-primary">RSVP</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <p class="hero-subtitle">13 March · Solstice Conservatory · Reykjavík</p>
+          <h1 class="hero-title">Aurora & Eli are getting married</h1>
+          <p>
+            Join us for an immersive celebration weaving together myth, neon, and
+            stardust as we say “I do.”
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#rsvp">Reserve your seats</a>
+            <a class="btn btn-ghost" href="#timeline">See the flow</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="section">
+        <div class="container">
+          <h2 class="section-title">Our Story</h2>
+          <div class="highlights">
+            <article class="card">
+              <h3>How We Met</h3>
+              <p>
+                A winter coding retreat sparked a conversation that never really
+                stopped.
+              </p>
+            </article>
+            <article class="card">
+              <h3>The Proposal</h3>
+              <p>
+                Under aurora-lit skies, Eli asked and Aurora said yes—on the
+                exact same rooftop where they shared their first dance.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Why March 13</h3>
+              <p>
+                It marks the midpoint between our birthdays and the perfect
+                moment to gather the people we love.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="timeline" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Celebration Timeline</h2>
+          <div class="schedule-grid">
+            <article class="session-card">
+              <h3>Guest Arrival & Welcome Toast</h3>
+              <p class="meta">15:00 · Glass Atrium</p>
+              <p>Signature mocktails, live strings, and photo installations.</p>
+            </article>
+            <article class="session-card">
+              <h3>Ceremony</h3>
+              <p class="meta">16:13 · Dawn Hall</p>
+              <p>
+                A storytelling-led ceremony blending vows, poetry, and ancestral
+                blessings.
+              </p>
+            </article>
+            <article class="session-card">
+              <h3>Feast & Afterparty</h3>
+              <p class="meta">18:00–Late · Moonlit Garden</p>
+              <p>
+                Immersive dining, three themed lounges, and DJs carrying us into
+                the night.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="venue" class="section">
+        <div class="container venue-card">
+          <div>
+            <h2 class="section-title" style="text-align: left">Venue</h2>
+            <p>
+              Solstice Conservatory, 22 Aurora Lane, Reykjavík. Onsite parking,
+              accessible entrances, and shuttles from city center hotels every
+              30 minutes.
+            </p>
+            <p>
+              Dress code leans creative black tie. Feel free to echo our
+              featured themes—Viking, Kyberpunk, or Fairy—in your accessories.
+            </p>
+          </div>
+          <div class="map" aria-label="Map placeholder"></div>
+        </div>
+      </section>
+
+      <section id="rsvp" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">RSVP & Themes</h2>
+          <p style="text-align: center">
+            Let us know you’re coming, whether you’ll bring a +1, and which
+            vibe you want to experience for the evening.
+          </p>
+          <form class="form-shell" id="rsvp-form">
+            <div class="inline-fields">
+              <!-- include blocks/text-field.html -->
+              <label class="field">
+                <span>First name</span>
+                <input
+                  class="control"
+                  type="text"
+                  name="firstName"
+                  placeholder="Aurora"
+                  autocomplete="given-name"
+                  required
+                />
+              </label>
+              <!-- include blocks/text-field.html -->
+              <label class="field">
+                <span>Last name</span>
+                <input
+                  class="control"
+                  type="text"
+                  name="lastName"
+                  placeholder="Loftsdóttir"
+                  autocomplete="family-name"
+                  required
+                />
+              </label>
+            </div>
+
+            <!-- include blocks/email-field.html -->
+            <label class="field">
+              <span>Email address</span>
+              <input
+                class="control"
+                type="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </label>
+
+            <!-- include blocks/select-field.html -->
+            <label class="field">
+              <span>Will you bring a +1?</span>
+              <select class="control" name="plusOne" required>
+                <option value="" disabled selected>Choose one</option>
+                <option value="solo">I’ll be celebrating solo</option>
+                <option value="bringing">I’m bringing a +1</option>
+              </select>
+            </label>
+
+            <!-- include blocks/text-field.html -->
+            <label class="field">
+              <span>Plus-one name (if applicable)</span>
+              <input
+                class="control"
+                type="text"
+                name="guestName"
+                placeholder="Guest full name"
+              />
+              <small class="field-description">
+                Leave blank if you’re not bringing a guest.
+              </small>
+            </label>
+
+            <!-- include blocks/radio-group.html -->
+            <fieldset class="field">
+              <legend>Choose your wedding theme experience</legend>
+              <p class="field-description">
+                Pick the lounge aesthetic and soundtrack you want reserved for
+                you.
+              </p>
+              <label class="radio-field">
+                <input type="radio" name="theme" value="viking" required />
+                <span>Viking · Longhouse feasts and runic keepsakes</span>
+              </label>
+              <label class="radio-field">
+                <input type="radio" name="theme" value="kyberpunk" required />
+                <span>Kyberpunk · Neon poetry and synthwave gardens</span>
+              </label>
+              <label class="radio-field">
+                <input type="radio" name="theme" value="fairy" required />
+                <span>Fairy · Bioluminescent blooms and harp remixes</span>
+              </label>
+            </fieldset>
+
+            <!-- include blocks/checkbox-list.html -->
+            <fieldset class="field">
+              <legend>Dietary preferences</legend>
+              <p class="field-description">
+                Select all that apply so our culinary team can prepare.
+              </p>
+              <label class="checkbox-field">
+                <input type="checkbox" name="diet[]" value="vegetarian" />
+                <span>Vegetarian</span>
+              </label>
+              <label class="checkbox-field">
+                <input type="checkbox" name="diet[]" value="vegan" />
+                <span>Vegan</span>
+              </label>
+              <label class="checkbox-field">
+                <input type="checkbox" name="diet[]" value="gluten-free" />
+                <span>Gluten-free</span>
+              </label>
+              <label class="checkbox-field">
+                <input type="checkbox" name="diet[]" value="allergies" />
+                <span>Allergy noted below</span>
+              </label>
+            </fieldset>
+
+            <!-- include blocks/textarea-field.html -->
+            <label class="field">
+              <span>Notes (access needs, song requests, etc.)</span>
+              <textarea
+                class="control"
+                name="notes"
+                rows="4"
+                placeholder="Tell us anything we should plan for"
+              ></textarea>
+            </label>
+
+            <!-- include blocks/consent-field.html -->
+            <label class="consent-field">
+              <input type="checkbox" name="consent" required />
+              <span>
+                I’m okay receiving updates about schedule, shuttles, and theme
+                assignments for our wedding celebration.
+              </span>
+            </label>
+
+            <!-- include blocks/submit-row.html -->
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send RSVP</button>
+              <button type="reset" class="btn btn-ghost">Clear form</button>
+            </div>
+            <p class="field-description">
+              You’ll get a confirmation email with arrival details and your
+              theme lounge tickets.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container faq">
+          <h2 class="section-title">FAQs</h2>
+          <details>
+            <summary>Can I update my +1 later?</summary>
+            <p>
+              Absolutely—just reply to your confirmation email before 1 March so
+              we can adjust seating.
+            </p>
+          </details>
+          <details>
+            <summary>Are kids welcome?</summary>
+            <p>
+              We love your littles, but this evening celebration is adults-only.
+            </p>
+          </details>
+          <details>
+            <summary>When should I arrive?</summary>
+            <p>
+              Doors open at 15:00 with shuttles running from the Harpa Concert
+              Hall at :00 and :30.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Aurora & Eli · All the love</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const toggle = document.querySelector('.nav-toggle');
+      const links = document.querySelector('.nav-links');
+      toggle.addEventListener('click', () => links.classList.toggle('open'));
+    </script>
+  </body>
+</html>
+
