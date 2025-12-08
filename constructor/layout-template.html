@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./base-styles.css" />
+    <title>Invitation Layout Template</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#home">EventName</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#speakers">Speakers</a></li>
+          <li><a href="#venue">Venue</a></li>
+          <li><a href="#rsvp" class="btn btn-primary">Register</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <p class="hero-subtitle">March 14–15 · City, Country</p>
+          <h1 class="hero-title">Celebration Headline</h1>
+          <p>One sentence value prop or welcome message.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#rsvp">Reserve a Spot</a>
+            <a class="btn btn-ghost" href="#schedule">Explore</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">About the Event</h2>
+          <div class="highlights">
+            <article class="card">
+              <h3>Who</h3>
+              <p>Outline who this invitation targets.</p>
+            </article>
+            <article class="card">
+              <h3>What</h3>
+              <p>Describe the format, activities, or promise.</p>
+            </article>
+            <article class="card">
+              <h3>Why</h3>
+              <p>Explain why guests should attend.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="schedule" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Schedule Snapshot</h2>
+          <div class="schedule-grid">
+            <article class="session-card">
+              <h3>Welcome Mixer</h3>
+              <p class="meta">Friday · 18:00 · Rooftop Lounge</p>
+              <p>Short description of the session.</p>
+            </article>
+            <article class="session-card">
+              <h3>Main Ceremony</h3>
+              <p class="meta">Saturday · 15:00 · Grand Hall</p>
+              <p>Short description of the session.</p>
+            </article>
+            <article class="session-card">
+              <h3>Afterparty</h3>
+              <p class="meta">Saturday · 20:30 · Garden Pavilion</p>
+              <p>Short description of the session.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="speakers" class="section">
+        <div class="container">
+          <h2 class="section-title">Hosts & Featured Guests</h2>
+          <div class="card-grid">
+            <article class="card">
+              <div class="avatar-ring"></div>
+              <h3>Alex Taylor</h3>
+              <p class="meta">Role or short bio</p>
+            </article>
+            <article class="card">
+              <div class="avatar-ring"></div>
+              <h3>Jordan Lee</h3>
+              <p class="meta">Role or short bio</p>
+            </article>
+            <article class="card">
+              <div class="avatar-ring"></div>
+              <h3>Morgan Patel</h3>
+              <p class="meta">Role or short bio</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="venue" class="section section-alt">
+        <div class="container venue-card">
+          <div>
+            <h2 class="section-title" style="text-align: left">Venue</h2>
+            <p>Address, parking, accessibility, nearby options.</p>
+          </div>
+          <div class="map" aria-label="Map placeholder"></div>
+        </div>
+      </section>
+
+      <section id="rsvp" class="section">
+        <div class="container">
+          <h2 class="section-title">RSVP</h2>
+          <p style="text-align: center">
+            Drop your preferred registration form inside the wrapper below.
+          </p>
+          <div class="form-shell">
+            <!-- Include one of the ready-made form shells or mix-and-match blocks -->
+            <p class="field-description">
+              Replace this note with your chosen registration form.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section-alt">
+        <div class="container faq">
+          <h2 class="section-title">FAQ</h2>
+          <details>
+            <summary>Can I bring a plus-one?</summary>
+            <p>Answer template.</p>
+          </details>
+          <details>
+            <summary>What should I wear?</summary>
+            <p>Answer template.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="container">
+          <h2 class="section-title">Gallery / Memories</h2>
+          <div class="media-grid">
+            <div class="media"></div>
+            <div class="media"></div>
+            <div class="media"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Names · All rights reserved</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const toggle = document.querySelector('.nav-toggle');
+      const links = document.querySelector('.nav-links');
+      toggle.addEventListener('click', () => links.classList.toggle('open'));
+    </script>
+  </body>
+</html>
+
